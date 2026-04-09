@@ -1,0 +1,23 @@
+[
+    {
+      "id": 7,
+      "title": "반가면 자개 북마크",
+      "imgUrl": "img/stationery/stationery7.jpg",
+      "content": "크레시미르의 반가면 모티브 자개 책갈피",
+      "price": 9500
+    },
+    {
+      "id": 8,
+      "title": "LED 스피커라인 포스트잇",
+      "imgUrl": "img/stationery/stationery8.jpg",
+      "content": "감독의 LED 스피커 연결선 디자인 포스트잇",
+      "price": 5000
+    },
+    {
+      "id": 9,
+      "title": "수호자 4인 캐릭터 떡메모지 세트",
+      "imgUrl": "img/stationery/stationery9.jpg",
+      "content": "가온, 에오루키나, 크레시미르, 감독 떡메모지 4종",
+      "price": 8500
+    }
+]
